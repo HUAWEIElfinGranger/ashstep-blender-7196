@@ -1,0 +1,5 @@
+shot,first,middle,last,count,fps,in_tc,out_tc_exclusive,camera,check,action,proxy,contact,match
+SH01,1,36,72,72,24,00:00:00:00,00:00:03:00,CAM.01,34,灯下俯身踏定。低机位侧移揭开守卫与灯的方位,08_preview/SH01/proxy.mp4,08_preview/SH01/contact.png,08_preview/SH01/match.png
+SH02,73,108,144,72,24,00:00:03:00,00:00:06:00,CAM.02,112,同镜瞬移至背后。残影留在灯下。刀尖击中背甲,08_preview/SH02/proxy.mp4,08_preview/SH02/contact.png,08_preview/SH02/match.png
+SH03,145,180,216,72,24,00:00:06:00,00:00:09:00,CAM.03,170,近看回腕与抽刃。枪杆倾斜。冷色刃光退尽,08_preview/SH03/proxy.mp4,08_preview/SH03/contact.png,08_preview/SH03/match.png
+SH04,217,252,288,72,24,00:00:09:00,00:00:12:00,CAM.04,264,越肩后撤。守卫屈膝。灯下只余空位,08_preview/SH04/proxy.mp4,08_preview/SH04/contact.png,08_preview/SH04/match.png
