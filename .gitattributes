@@ -1,0 +1,4 @@
+* -text
+*.blend binary -delta
+*.png binary -delta
+*.mp4 binary -delta
